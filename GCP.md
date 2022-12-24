@@ -1,0 +1,1 @@
+# [Landing Zone](https://cloud.google.com/architecture/landing-zones)
