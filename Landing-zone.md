@@ -1,0 +1,2 @@
+A landing zone is a modular and scalable configuration that enables organizations to adopt cloud for their business needs.
+- often a prerequisite to deploying enterprise workloads in a cloud environment.
