@@ -19,4 +19,7 @@ optional elements
 Pre-requisite
 - You must have the right team to perform the tasks
 - Use a project management process
-- Follow technical best practices
+
+Technical best practices
+- Using Infrastructure as Code (IaC) to make your deployment repeatable and modular
+- Build a CI/CI pipeline to deploys infrastructure changes using GitOps
