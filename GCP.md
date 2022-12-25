@@ -16,4 +16,4 @@ A blueprint is a package of deployable, reusable configuration and policy that i
 
 ## Kubernetes Resource Model (KRM) blueprints
 - Not part of landing zone technical best practices
-[Hosted on Github](https://github.com/GoogleCloudPlatform/blueprints)
+- [Hosted on Github](https://github.com/GoogleCloudPlatform/blueprints)
