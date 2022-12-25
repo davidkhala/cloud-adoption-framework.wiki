@@ -13,7 +13,9 @@ A blueprint is a package of deployable, reusable configuration and policy that i
 - Part of landing zone technical best practices
 
 ### Security Foundation Terraform blueprint 
-
+[The Git repos shows how the CFT Terraform modules can build a secure foundation](https://github.com/terraform-google-modules/terraform-example-foundation)
+0. bootstrap (semi-automate)
+  - executes the [CFT Bootstrap module](https://github.com/terraform-google-modules/terraform-google-bootstrap)
 ## Kubernetes Resource Model (KRM) blueprints
 - Not part of landing zone technical best practices
 - [Hosted on Github](https://github.com/GoogleCloudPlatform/blueprints)
