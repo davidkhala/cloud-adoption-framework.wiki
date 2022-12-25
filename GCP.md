@@ -10,7 +10,8 @@ A blueprint is a package of deployable, reusable configuration and policy that i
 
 ## Terraform blueprints
 [Catelog](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
+- Part of landing zone technical best practices
 
 ## Kubernetes Resource Model (KRM) blueprints
-Not a mandatory for landing zone
+- Not part of landing zone technical best practices
 [Hosted on Github](https://github.com/GoogleCloudPlatform/blueprints)
