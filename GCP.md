@@ -19,7 +19,7 @@ collaborative, and self-motivated.
 - Quick wins
 - It should not be undervalued. There is also great value in the lessons learned through experimentation, beyond benefits from lower TCO outcome
 
-Focus
+Focus: **optimizing cost**
 - Reducing the cost of discrete systems. 
 - getting to the cloud with minimal disruption on IT teams(People), your applications and software tools (technology) and operating model (process)
 
@@ -32,7 +32,7 @@ Boundary
 ### Strategic phase
 - A broader vision governs individual workloads
 - begin to embrace change
-Focus
+Focus: **increasing value**
 - IT teams are increasing the value of harnessing the cloud for your business operations
 - designed and developed with an eye to future needs and scale
 
