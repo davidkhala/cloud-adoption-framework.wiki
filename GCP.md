@@ -41,5 +41,7 @@ Focus
 - integrating the data and insights garnered from working now in the cloud
 - Transform IT from a cost center to a partner to the business.
 
+# Move forward: implement by workstreams
+Workstreams == epics in Agile
 
 
