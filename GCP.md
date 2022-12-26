@@ -1,4 +1,4 @@
-[CAF white-paper](https://services.google.com/fh/files/misc/google_cloud_adoption_framework_whitepaper.pdf)
+[presented in white-paper](https://services.google.com/fh/files/misc/google_cloud_adoption_framework_whitepaper.pdf)
 
 Cloud Maturity Scale
 ![image](https://user-images.githubusercontent.com/7227589/209492878-66bb1704-cb48-4648-9dc6-5559439c5cac.png)
