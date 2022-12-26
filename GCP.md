@@ -8,11 +8,24 @@ A blueprint is a package of deployable, reusable configuration and policy that i
 
 - GCP provides blueprints for either Kubernetes or Terraform.
 
-## Terraform blueprints
-[Catelog](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
+## Cloud Foundation Toolkit (CFT)
+aka **Terraform blueprints**
 - Part of landing zone technical best practices
 
+It consist of 
+0. [terraform-google-bootstrap](https://github.com/terraform-google-modules/terraform-google-bootstrap) 
+  - aka CFT Bootstrap module
+  - help bootstrap a GCP organization, creating all the required GCP resources & permissions
+  - semi-automate and mannual
+1. 
+
+
+ 
+[Catelog](https://cloud.google.com/docs/terraform/blueprints/terraform-blueprints)
+
+
 ### Security Foundation Terraform blueprint 
+It consists of step 0 and 1 of Cloud Foundation Toolkit
 [The Git repos shows how the CFT Terraform modules can build a secure foundation](https://github.com/terraform-google-modules/terraform-example-foundation)
 #### 0. bootstrap (semi-automate)
 [terraform-google-bootstrap](https://github.com/terraform-google-modules/terraform-google-bootstrap) (aka CFT Bootstrap module) is to help bootstrap a GCP organization, creating all the required GCP resources & permissions
