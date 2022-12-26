@@ -17,10 +17,12 @@ collaborative, and self-motivated.
 ### Tactical phase
 - Individual workloads are in place
 - Quick wins
+- It should not be undervalued
 
 Focus
-- Reducing the cost of discrete systems
-- getting to the cloud with minimal disruption
+- Reducing the cost of discrete systems. Benefits from lower TCO outcome
+- getting to the cloud with minimal disruption on IT teams(People), your applications and software tools (technology) and operating model (process)
+
 
 Boundary
 - no coherent plan encompassing all of workloads with a strategy for building out to the future.
