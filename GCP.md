@@ -17,16 +17,18 @@ collaborative, and self-motivated.
 ### Tactical phase
 - Individual workloads are in place
 - Quick wins
-- It should not be undervalued
+- It should not be undervalued. There is also great value in the lessons learned through experimentation, beyond benefits from lower TCO outcome
 
 Focus
-- Reducing the cost of discrete systems. Benefits from lower TCO outcome
+- Reducing the cost of discrete systems. 
 - getting to the cloud with minimal disruption on IT teams(People), your applications and software tools (technology) and operating model (process)
 
 
 Boundary
 - no coherent plan encompassing all of workloads with a strategy for building out to the future.
 - no provision for scale. 
+- Be cautious if your business does not already have firsthand experience running production use cases in the cloud today
+
 ### Strategic phase
 - A broader vision governs individual workloads
 - begin to embrace change
