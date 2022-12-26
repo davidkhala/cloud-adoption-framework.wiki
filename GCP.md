@@ -1,9 +1,10 @@
 [presented in white-paper](https://services.google.com/fh/files/misc/google_cloud_adoption_framework_whitepaper.pdf)
+GCP believe: CAF comprises the Cloud Maturity Scale and the epics
 
-Cloud Maturity Scale
+# Cloud Maturity Scale
 ![image](https://user-images.githubusercontent.com/7227589/209492878-66bb1704-cb48-4648-9dc6-5559439c5cac.png)
 
-4 themes(realms)： 
+## Themes (realms)
 - Learn
 - Lead
   - The extent to which IT teams are supported by a mandate from leadership to 
@@ -13,7 +14,7 @@ collaborative, and self-motivated.
 - Secure
 
 
-## Tactical phase
+### Tactical phase
 - Individual workloads are in place
 - Quick wins
 
@@ -24,14 +25,14 @@ Focus
 Boundary
 - no coherent plan encompassing all of workloads with a strategy for building out to the future.
 - no provision for scale. 
-## Strategic phase
+### Strategic phase
 - A broader vision governs individual workloads
 - begin to embrace change
 Focus
 - IT teams are increasing the value of harnessing the cloud for your business operations
 - designed and developed with an eye to future needs and scale
 
-## Transformational phase
+### Transformational phase
 - cloud operations functioning smoothly
 - Your people and processes are being transformed
 - Existing data is transparently shared. New data is collected and analyzed.
@@ -41,7 +42,7 @@ Focus
 - integrating the data and insights garnered from working now in the cloud
 - Transform IT from a cost center to a partner to the business.
 
-# Move forward: implement by workstreams
-Workstreams == epics in Agile
+## Workstreams (Epics)
+
 
 
