@@ -13,6 +13,8 @@ collaborative, and self-motivated.
 - Scale
 - Secure
 
+## 3 Phases
+In each phase, you will likely implement some degree of change to your IT teams (people), your applications and software tools (technology), and your operating model (process)
 
 ### Tactical phase
 - Individual workloads are in place
@@ -23,15 +25,16 @@ Focus: **optimizing cost**
 - Reducing the cost of discrete systems. 
 - getting to the cloud with minimal disruption on IT teams(People), your applications and software tools (technology) and operating model (process)
 
-
 Boundary
 - no coherent plan encompassing all of workloads with a strategy for building out to the future.
 - no provision for scale. 
 - Be cautious if your business does not already have firsthand experience running production use cases in the cloud today
 
+
 ### Strategic phase
 - A broader vision governs individual workloads
 - begin to embrace change
+
 Focus: **increasing value**
 - IT teams are increasing the value of harnessing the cloud for your business operations
 - designed and developed with an eye to future needs and scale
